@@ -43,7 +43,7 @@ Portfolio/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   https://github.com/binara-k/portfolio-website.git
    ```
 
 2. Open the downloaded project folder in VS Code or File Explorer.
