@@ -25,19 +25,15 @@ The website provides an overview of my work and serves as a platform for visitor
 ## Projects Included
 
 ### 1. Pomodoro Timer App
-
 A productivity application designed to help users manage their time using focus and break sessions.
 
 ### 2. Quiz App
-
 An interactive quiz application featuring multiple-choice questions, answer checking, and score tracking.
 
 ### 3. Recipe Book App UI/UX Design
-
 A recipe book application interface prototype created using Figma.
 
 ### 4. Rock Paper Scissors Game
-
 A simple interactive game where users play Rock Paper Scissors against the computer.
 
 ## Project Structure
@@ -61,7 +57,8 @@ Portfolio/
 1. Clone this repository:
 
    ```bash
-   git clone 
+   git clone YOUR_REPOSITORY_URL
+   ```
 
 2. Open the downloaded project folder.
 
@@ -72,8 +69,9 @@ No additional installation or build tools are required.
 ## Contact
 
 - **Name:** Binara Karunathilake
-- **Email:** binara2002karunathilake@gmail.com
-- **GitHub:** binara-k
+- **Email:** [binara2002karunathilake@gmail.com](mailto:binara2002karunathilake@gmail.com)
+- **GitHub:** [binara-k](https://github.com/binara-k)
+
 ## License
 
 This project is created for personal portfolio and educational purposes.
