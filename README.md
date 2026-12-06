@@ -60,8 +60,6 @@ This portfolio website uses dummy personal information, sample skills, professio
 
 **Binara Karunathilake**
 
-GitHub: [binara-k](https://github.com/binara-k)
-
 ## License
 
 This project is created for educational and demonstration purposes.
