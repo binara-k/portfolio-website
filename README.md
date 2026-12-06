@@ -1,40 +1,26 @@
-# Personal Portfolio Website
+# Personal Portfolio Website (Sample Data)
 
-A personal portfolio website designed to showcase my skills, projects, educational background, and interests in web development and UI/UX design.
+A responsive personal portfolio website designed to showcase skills, projects, educational background, and professional interests.
 
-The website provides an overview of my work and serves as a platform for visitors, recruiters, and potential collaborators to learn more about me.
+The website demonstrates frontend web development concepts through an interactive and visually appealing design.
 
 ## Features
 
 - **Home Section:** Introduction with an animated typing effect.
-- **About Section:** Personal introduction, educational background, and development interests.
+- **About Section:** Sample personal introduction and background information.
 - **Skills Section:** Visual representation of technical skills using progress bars.
-- **Services Section:** Overview of web development, UI/UX design, responsive design, and prototyping services.
-- **Projects Section:** Showcases selected projects with descriptions, technologies, live demos, and source code links.
+- **Services Section:** Sample web development and UI/UX design services.
+- **Projects Section:** Displays sample project information and project links.
 - **Contact Section:** Contact form and social media links.
 - **Responsive Design:** Layout adapts to different screen sizes.
 
 ## Technologies Used
 
-- HTML5 – Website structure
-- CSS3 – Styling, layouts, animations, and responsive design
-- JavaScript – Interactive features and typing animation
-- Font Awesome – Icons
-- Google Fonts (Poppins) – Typography
-
-## Projects Included
-
-### 1. Pomodoro Timer App
-A productivity application designed to help users manage their time using focus and break sessions.
-
-### 2. Quiz App
-An interactive quiz application featuring multiple-choice questions, answer checking, and score tracking.
-
-### 3. Recipe Book App UI/UX Design
-A recipe book application interface prototype created using Figma.
-
-### 4. Rock Paper Scissors Game
-A simple interactive game where users play Rock Paper Scissors against the computer.
+- **HTML5** – Website structure
+- **CSS3** – Styling, layouts, animations, and responsive design
+- **JavaScript** – Interactive features and typing animation
+- **Font Awesome** – Icons
+- **Google Fonts (Poppins)** – Typography
 
 ## Project Structure
 
@@ -60,18 +46,22 @@ Portfolio/
    git clone YOUR_REPOSITORY_URL
    ```
 
-2. Open the downloaded project folder.
+2. Open the downloaded project folder in VS Code or File Explorer.
 
-3. Open `index.html` in your web browser.
+3. Open `index.html` in a web browser to view the website.
 
 No additional installation or build tools are required.
 
-## Contact
+## Disclaimer – Sample Data
 
-- **Name:** Binara Karunathilake
-- **Email:** [binara2002karunathilake@gmail.com](mailto:binara2002karunathilake@gmail.com)
-- **GitHub:** [binara-k](https://github.com/binara-k)
+This portfolio website uses dummy personal information, sample skills, professional background details, and demonstration content. All information displayed is provided for design and demonstration purposes only and does not represent an actual personal or professional profile.
+
+## Author
+
+**Binara Karunathilake**
+
+GitHub: [binara-k](https://github.com/binara-k)
 
 ## License
 
-This project is created for personal portfolio and educational purposes.
+This project is created for educational and demonstration purposes.
