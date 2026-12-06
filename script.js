@@ -1,118 +1,56 @@
+let sections = document.querySelectorAll("section");
+let navLinks = document.querySelectorAll("header nav a");
 
-document.addEventListener("DOMContentLoaded", () => {
-    const menuToggle = document.getElementById("menu-toggle");
-    const navbar = document.getElementById("navbar");
-    const navLinks = document.querySelectorAll(".navbar a");
-    const sections = document.querySelectorAll("main section[id]");
-    const typingElement = document.querySelector(".typing");
-    const contactForm = document.getElementById("contact-form");
-    const yearElement = document.getElementById("current-year");
+window.onscroll = () => {
+  let top = window.scrollY;
+  sections.forEach(sec => {
+    let offset = sec.offsetTop - 150;
+    let height = sec.offsetHeight;
+    let id = sec.getAttribute("id");
 
-    // Mobile navigation
-    menuToggle.addEventListener("click", () => {
-        const isOpen = navbar.classList.toggle("active");
-
-        menuToggle.classList.toggle("open", isOpen);
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.innerHTML = isOpen
-            ? '<i class="fas fa-times"></i>'
-            : '<i class="fas fa-bars"></i>';
-    });
-
-    // Close mobile menu after selecting a section
-    navLinks.forEach(link => {
-        link.addEventListener("click", () => {
-            navbar.classList.remove("active");
-            menuToggle.classList.remove("open");
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
-        });
-    });
-
-    // Update active navigation link while scrolling
-    function updateActiveLink() {
-        let currentSection = "home";
-
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - 150;
-
-            if (window.scrollY >= sectionTop) {
-                currentSection = section.id;
-            }
-        });
-
-        navLinks.forEach(link => {
-            link.classList.toggle(
-                "active",
-                link.getAttribute("href") === `#${currentSection}`
-            );
-        });
+    if (top >= offset && top < offset + height) {
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        document.querySelector("header nav a[href*=" + id + "]").classList.add("active");
+      });
+      sec.classList.add("show");
     }
+  });
+};
 
-    window.addEventListener("scroll", updateActiveLink);
-    updateActiveLink();
+const typingElement = document.querySelector(".typing");
+const careers = ["Web Developer", "Frontend Designer"];
+let careerIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
 
-    // Typing animation
-    if (typingElement) {
-        const words = ["Web Developer", "Frontend Designer"];
-        let wordIndex = 0;
-        let characterIndex = 0;
-        let deleting = false;
-
-        function typeEffect() {
-            const currentWord = words[wordIndex];
-
-            if (deleting) {
-                characterIndex--;
-            } else {
-                characterIndex++;
-            }
-
-            typingElement.textContent = currentWord.substring(0, characterIndex);
-
-            let delay = deleting ? 65 : 110;
-
-            if (!deleting && characterIndex === currentWord.length) {
-                deleting = true;
-                delay = 1500;
-            } else if (deleting && characterIndex === 0) {
-                deleting = false;
-                wordIndex = (wordIndex + 1) % words.length;
-                delay = 400;
-            }
-
-            setTimeout(typeEffect, delay);
-        }
-
-        typeEffect();
+function typeEffect() {
+  let current = careers[careerIndex];
+  if (isDeleting) {
+    typingElement.textContent = current.substring(0, charIndex--);
+    if (charIndex < 0) {
+      isDeleting = false;
+      careerIndex = (careerIndex + 1) % careers.length;
+      setTimeout(typeEffect, 400);
+    } else {
+      setTimeout(typeEffect, 50);
     }
-
-    // Automatically update footer year
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
+  } else {
+    typingElement.textContent = current.substring(0, charIndex++);
+    if (charIndex > current.length) {
+      isDeleting = true;
+      setTimeout(typeEffect, 1000);
+    } else {
+      setTimeout(typeEffect, 100);
     }
+  }
+}
+typeEffect();
 
-    // Contact form opens the user's email application
-    if (contactForm) {
-        contactForm.addEventListener("submit", event => {
-            event.preventDefault();
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
 
-            const name = document.getElementById("name").value.trim();
-            const email = document.getElementById("email").value.trim();
-            const message = document.getElementById("message").value.trim();
-
-            if (!name || !email || !message) {
-                alert("Please complete all fields.");
-                return;
-            }
-
-            const subject = encodeURIComponent(`Portfolio Contact - ${name}`);
-            const body = encodeURIComponent(
-                `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
-            );
-
-            window.location.href =
-                `mailto:binarakarunathilake@gmail.com?subject=${subject}&body=${body}`;
-        });
-    }
+menuToggle.addEventListener("click", () => {
+  navbar.classList.toggle("active");
+  menuToggle.classList.toggle("open"); 
 });
