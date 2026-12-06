@@ -1,386 +1,149 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Binara's personal portfolio showcasing web development projects, skills, and UI/UX design work.">
-    <title>Binara | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binara • Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header class="header">
-        <a href="#home" class="logo">Binara<span>.</span></a>
+  <header>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
+  <section id="home" class="section">
+    <div class="home-image">
+      <div class="image-box">
+        <img src="my_photo.jpg" alt="Your Photo">
+      </div>
+    </div>
+    <div class="home-content">
+      <h1>Hey I'm <span>Binara</span></h1>
+      <h3>I'm a <span class="typing"></span></h3>
+      <p>who creates responsive, user-friendly, and visually appealing websites. I enjoy combining clean code with modern design to deliver seamless digital experiences.</p>
+      <div class="social-links">
+        <a href="https://github.com/binara2002k" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:binarakarunathilake@gmail.com?subject=Hello%20Binara&body=I%20saw%20your%20portfolio!"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="btn-box">
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="#projects" class="btn">Projects</a>
+      </div>
+    </div>
+  </section>
 
-        <nav class="navbar" id="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+  <section id="about">
+    <h2 class="about-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-image">
+        <img src="my_photo.jpg" alt="My Photo">
+      </div>
+      <div class="about-text"><P>I’m Binara, a passionate<strong> Web Developer & Frontend Designer</strong> dedicated to building clean, user-friendly, and engaging digital experiences. I love blending creativity with technology to design websites that not only look modern but also perform seamlessly across devices. My focus is on turning ideas into reality through smart coding and thoughtful design. I enjoy solving complex problems with simple, elegant solutions. I’m constantly learning new technologies to stay ahead in the fast-evolving tech world. My ultimate goal is to create digital products that inspire, engage, and make a real impact</p> <!-- Right Side Skills Cards --> <div class="about-card"> <div class="cards-grid"> <div class="card"> <i class="fas fa-graduation-cap"></i> <p>Undergraduate in ICT</p> </div> <div class="card"> <i class="fas fa-laptop-code"></i> <p>Frontend Development</p> </div> <div class="card"> <i class="fas fa-code"></i> <p>Skilled in HTML, CSS, JavaScript and Figma</p> </div> <div class="card"> <i class="fas fa-map-marker-alt"></i> <p>Sri Lanka</p> </div> </div> </div> </div> </section>
 
-    <main>
-        <!-- Home Section -->
-        <section class="home section" id="home">
-            <div class="home-content">
-                <p class="welcome-text">WELCOME TO MY PORTFOLIO</p>
-                <h1>Hey, I'm <span>Binara</span></h1>
+  <section class="skills-section" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+      <div class="skills-left">
+        <div class="skill"><p>Figma</p><div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div></div>
+        <div class="skill"><p>HTML</p><div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div></div>
+        <div class="skill"><p>CSS</p><div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div></div>
+        <div class="skill"><p>JavaScript</p><div class="skill-bar"><div class="skill-fill" style="width: 70%;"></div></div></div>
+      </div>
+      <div class="skills-right">
+        <h3 class="skills-subtitle">What I Can Do For You?</h3>
+        <div class="services">
+          <div class="service"><i class="fas fa-code"></i><h4>Web Development</h4><p>Building responsive and scalable websites.</p></div>
+          <div class="service"><i class="fas fa-pencil-ruler"></i><h4>UI/UX Design</h4><p>Designing modern, user-friendly interfaces.</p></div>
+          <div class="service"><i class="fas fa-mobile-alt"></i><h4>Responsive Design</h4><p>Layouts that adapt to all devices.</p></div>
+          <div class="service"><i class="fas fa-project-diagram"></i><h4>Prototyping</h4><p>Transforming ideas into interactive prototypes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                <h2>I'm a <span class="typing">Web Developer</span></h2>
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      
+      <div class="project-card">
+        <img src="pomodoro_timer.png" alt="Pomodoro Timer Screenshot">
+        <h3>Pomodoro Timer App</h3>
+        <p>A simple productivity app that uses the Pomodoro technique with focus sessions and short breaks.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <div class="button-group">
+          <a href="https://binara2002k.github.io/pomodoro-timer-app/" target ="_blank" class ="btn">Live Demo</a>
+          <a href="https://github.com/binara2002k/pomodoro-timer-app.git" target="_blank" class="btn secondary">View Code</a>
+        </div>
+      </div>
 
-                <p class="home-description">
-                    I enjoy creating responsive, user-friendly and visually appealing
-                    websites. I am passionate about learning new technologies and
-                    developing my skills through practical projects.
-                </p>
+      <div class="project-card">
+        <img src="quiz_app.png" alt="Quiz App Screenshot">
+        <h3>Quiz App</h3>
+        <p>A simple interactive quiz app with multiple-choice questions and skip feature.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <div class="button-group">
+          <a href="https://binara2002k.github.io/quiz-app/" target="_blank" class="btn">Live Demo</a>
+          <a href="https://github.com/binara2002k/quiz-app.git" target="_blank" class="btn secondary">View Code</a>
+        </div>
+      </div>
 
-                <div class="social-links">
-                    <a href="https://github.com/binara2002k" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:binarakarunathilake@gmail.com" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                </div>
+      <div class="project-card">
+        <img src="recipe_app.png" alt="Recipe Book App Design">
+        <h3> UI/UX Design Prototype – Recipe Book App </h3>
+        <p>A mobile app design for browsing and saving recipes, built in Figma with interactive prototype.</p>
+        <p><strong>Technologies:</strong> Figma</p>
+        <div class="button-group single">
+          <a href="https://www.figma.com/proto/RcjrRzhsNx7BgU9xVfbOIM/Practical-05?node-id=4-2&starting-point-node-id=4%3A2&t=Gv0d6SZNrhQGY49Q-1" target="_blank" class="btn">View Design</a>
+        </div>
+      </div>
 
-                <div class="button-group">
-                    <a href="#contact" class="btn">Contact Me</a>
-                    <a href="#projects" class="btn btn-outline">View Projects</a>
-                </div>
-            </div>
+      <div class="project-card">
+        <img src="rock-paper-scissors.png" alt="Rock Paper Scissors Game Screenshot">
+        <h3>Rock Paper Scissors Game</h3>
+        <p> A fun interactive game where the player competes against the computer by choosing Rock, Paper or Scissors. The winner is determined instantly with real-time results.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <div class="button-group">
+          <a href= "https://binara2002k.github.io/rock-paper-scissors-game/" target="_blank" class="btn">Live Demo</a>
+          <a href="https://github.com/binara2002k/rock-paper-scissors-game.git"target="_blank" class="btn secondary">View Code</a>
+        </div>
+      </div>
 
-            <div class="home-image">
-                <div class="image-circle">
-                    <img src="my_photo.jpg" alt="Portrait of Binara">
-                </div>
-                <div class="floating-text">ICT Undergraduate</div>
-            </div>
-        </section>
+    </div>
+  </section>
 
-        <!-- About Section -->
-        <section class="about section" id="about">
-            <div class="section-heading">
-                <p class="section-subtitle">GET TO KNOW ME</p>
-                <h2>About <span>Me</span></h2>
-            </div>
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <h3 class="reach-me">Reach Me</h3>
+    <div class="social-links contact-social">
+      <a href="https://github.com/binara2002k" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="mailto:binarakarunathilake@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
 
-            <div class="about-container">
-                <div class="about-image">
-                    <img src="my_photo.jpg" alt="Binara">
-                </div>
+  <footer>
+    <p>© 2026 Binara Karunathilake | All Rights Reserved</p>
+  </footer>
 
-                <div class="about-content">
-                    <h3>Web Developer &amp; ICT Undergraduate</h3>
-
-                    <p>
-                        I am an ICT undergraduate at Rajarata University of Sri Lanka
-                        with an interest in web development and technology. I enjoy
-                        designing and developing clean, modern and user-friendly
-                        digital experiences.
-                    </p>
-
-                    <p>
-                        Through academic and personal projects, I continue to improve
-                        my programming, problem-solving and design skills. I am
-                        always interested in learning new technologies and exploring
-                        opportunities to grow as a developer.
-                    </p>
-
-                    <div class="about-cards">
-                        <div class="about-card">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>Undergraduate in ICT</p>
-                            </div>
-                        </div>
-
-                        <div class="about-card">
-                            <i class="fas fa-code"></i>
-                            <div>
-                                <h4>Development</h4>
-                                <p>Frontend Web Development</p>
-                            </div>
-                        </div>
-
-                        <div class="about-card">
-                            <i class="fas fa-laptop-code"></i>
-                            <div>
-                                <h4>Technologies</h4>
-                                <p>HTML, CSS, JavaScript</p>
-                            </div>
-                        </div>
-
-                        <div class="about-card">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Sri Lanka</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <a href="#contact" class="btn">Let's Connect</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section class="skills section" id="skills">
-            <div class="section-heading">
-                <p class="section-subtitle">WHAT I CAN DO</p>
-                <h2>My <span>Skills</span></h2>
-            </div>
-
-            <div class="skills-container">
-                <div class="skill-list">
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>HTML</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress html-progress"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>CSS</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress css-progress"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>JavaScript</span>
-                            <span>70%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress js-progress"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Figma</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress figma-progress"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="services-grid">
-                    <div class="service-card">
-                        <i class="fas fa-laptop-code"></i>
-                        <h3>Web Development</h3>
-                        <p>Building functional and user-friendly websites.</p>
-                    </div>
-
-                    <div class="service-card">
-                        <i class="fas fa-palette"></i>
-                        <h3>UI/UX Design</h3>
-                        <p>Creating clean and attractive user interfaces.</p>
-                    </div>
-
-                    <div class="service-card">
-                        <i class="fas fa-mobile-alt"></i>
-                        <h3>Responsive Design</h3>
-                        <p>Designing websites for different screen sizes.</p>
-                    </div>
-
-                    <div class="service-card">
-                        <i class="fas fa-pen-ruler"></i>
-                        <h3>Prototyping</h3>
-                        <p>Developing interface ideas and design prototypes.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects section" id="projects">
-            <div class="section-heading">
-                <p class="section-subtitle">SOME THINGS I'VE BUILT</p>
-                <h2>My <span>Projects</span></h2>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="pomodoro_timer.png" alt="Pomodoro Timer application screenshot">
-                    </div>
-                    <div class="project-content">
-                        <span class="project-type">Web Application</span>
-                        <h3>Pomodoro Timer</h3>
-                        <p>
-                            A productivity timer with customizable focus and break
-                            durations, session tracking and sound notifications.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://binara2002k.github.io/pomodoro-timer-app/" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/binara2002k/pomodoro-timer-app" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> Source Code
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="quiz_app.png" alt="Quiz application screenshot">
-                    </div>
-                    <div class="project-content">
-                        <span class="project-type">Web Application</span>
-                        <h3>Quiz App</h3>
-                        <p>
-                            An interactive quiz application featuring multiple-choice
-                            questions, answer checking, skipping and score tracking.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://binara2002k.github.io/quiz-app/" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/binara2002k/quiz-app" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> Source Code
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="recipe_app.png" alt="Recipe Book UI design screenshot">
-                    </div>
-                    <div class="project-content">
-                        <span class="project-type">UI/UX Design</span>
-                        <h3>Recipe Book App</h3>
-                        <p>
-                            A recipe book application interface concept designed
-                            to provide a simple and user-friendly experience.
-                        </p>
-                        <div class="project-tags">
-                            <span>Figma</span>
-                            <span>UI Design</span>
-                            <span>Prototype</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://www.figma.com/proto/RcjrRzhsNx7BgU9xVfbOIM/Practical-05?node-id=4-2&starting-point-node-id=4%3A2&t=Gv0d6SZNrhQGY49Q-1" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> View Prototype
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="rock-paper-scissors.png" alt="Rock Paper Scissors game screenshot">
-                    </div>
-                    <div class="project-content">
-                        <span class="project-type">JavaScript Game</span>
-                        <h3>Rock Paper Scissors</h3>
-                        <p>
-                            A simple interactive game where users play against
-                            the computer with randomly generated choices.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://binara2002k.github.io/rock-paper-scissors-game/" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/binara2002k/rock-paper-scissors-game" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> Source Code
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="contact section" id="contact">
-            <div class="section-heading">
-                <p class="section-subtitle">LET'S TALK</p>
-                <h2>Contact <span>Me</span></h2>
-            </div>
-
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>Let's work together</h3>
-                    <p>
-                        Have a project idea, an opportunity or just want to connect?
-                        Feel free to send me a message.
-                    </p>
-
-                    <a href="mailto:binarakarunathilake@gmail.com" class="contact-detail">
-                        <i class="fas fa-envelope"></i>
-                        <span>binarakarunathilake@gmail.com</span>
-                    </a>
-
-                    <a href="https://github.com/binara2002k" target="_blank" rel="noopener noreferrer" class="contact-detail">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub Profile</span>
-                    </a>
-                </div>
-
-                <form id="contact-form" class="contact-form">
-                    <input type="text" id="name" placeholder="Your Name" required>
-                    <input type="email" id="email" placeholder="Your Email" required>
-                    <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn">
-                        Send Message <i class="fas fa-paper-plane"></i>
-                    </button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>&copy; <span id="current-year"></span> Binara. All Rights Reserved.</p>
-        <a href="#home" class="back-to-top" aria-label="Back to top">
-            <i class="fas fa-arrow-up"></i>
-        </a>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
