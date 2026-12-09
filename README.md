@@ -88,7 +88,7 @@ No additional installation or build tools are required.
 
 This portfolio website uses dummy personal information, sample skills, professional background details, and demonstration content. All information displayed is provided for design and demonstration purposes only and does not represent an actual personal or professional profile.
 
-## Author
+## Developer
 
 **Binara Karunathilake**
 
