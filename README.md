@@ -4,6 +4,10 @@ A responsive personal portfolio website designed to showcase skills, projects, e
 
 The website demonstrates frontend web development concepts through an interactive and visually appealing design.
 
+## Screenshots
+
+![Personal Portfolio Website](screenshots/portfolio.png)
+
 ## Features
 
 - **Home Section:** Introduction with an animated typing effect.
@@ -16,16 +20,19 @@ The website demonstrates frontend web development concepts through an interactiv
 
 ## Technologies Used
 
-- **HTML5** – Website structure
-- **CSS3** – Styling, layouts, animations, and responsive design
-- **JavaScript** – Interactive features and typing animation
-- **Font Awesome** – Icons
-- **Google Fonts (Poppins)** – Typography
+- **HTML5** – Website structure.
+- **CSS3** – Styling, layouts, animations, and responsive design.
+- **JavaScript** – Interactive features and typing animation.
+- **Font Awesome** – Icons.
+- **Google Fonts (Poppins)** – Typography.
 
 ## Project Structure
 
 ```text
 Portfolio/
+│
+├── screenshots/
+│   └── portfolio.png
 │
 ├── index.html
 ├── style.css
@@ -42,13 +49,17 @@ Portfolio/
 
 1. Clone this repository:
 
-   ```bash
-   https://github.com/binara-k/portfolio-website.git
-   ```
+```bash
+git clone https://github.com/binara-k/portfolio-website.git
+```
 
-2. Open the downloaded project folder in VS Code or File Explorer.
+2. Navigate to the project folder:
 
-3. Open `index.html` in a web browser to view the website.
+```bash
+cd portfolio-website
+```
+
+3. Open `index.html` in your web browser.
 
 No additional installation or build tools are required.
 
@@ -56,7 +67,7 @@ No additional installation or build tools are required.
 
 This portfolio website uses dummy personal information, sample skills, professional background details, and demonstration content. All information displayed is provided for design and demonstration purposes only and does not represent an actual personal or professional profile.
 
-## Author
+## Developer
 
 **Binara Karunathilake**
 
