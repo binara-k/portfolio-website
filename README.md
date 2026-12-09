@@ -6,7 +6,20 @@ The website demonstrates frontend web development concepts through an interactiv
 
 ## Screenshots
 
-![Personal Portfolio Website](screenshots/portfolio.png)
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. About Page
+![About Page](screenshots/about.png)
+
+### 3. Skills and Services
+![Skills and Services](screenshots/skills-services.png)
+
+### 4. Projects
+![Projects](screenshots/projects.png)
+
+### 5. Contact
+![Contact](screenshots/contact.png)
 
 ## Features
 
@@ -29,10 +42,14 @@ The website demonstrates frontend web development concepts through an interactiv
 ## Project Structure
 
 ```text
-Portfolio/
+portfolio-website/
 │
 ├── screenshots/
-│   └── portfolio.png
+│   ├── home.png
+│   ├── about.png
+│   ├── skills-services.png
+│   ├── projects.png
+│   └── contact.png
 │
 ├── index.html
 ├── style.css
@@ -45,21 +62,25 @@ Portfolio/
 └── rock-paper-scissors.png
 ```
 
-## How to Run Locally
+## Getting Started
 
-1. Clone this repository:
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/binara-k/portfolio-website.git
 ```
 
-2. Navigate to the project folder:
+### 2. Navigate to the Project Folder
 
 ```bash
 cd portfolio-website
 ```
 
-3. Open `index.html` in your web browser.
+### 3. Run the Application
+
+Open the `index.html` file in your web browser.
 
 No additional installation or build tools are required.
 
@@ -67,7 +88,7 @@ No additional installation or build tools are required.
 
 This portfolio website uses dummy personal information, sample skills, professional background details, and demonstration content. All information displayed is provided for design and demonstration purposes only and does not represent an actual personal or professional profile.
 
-## Developer
+## Author
 
 **Binara Karunathilake**
 
